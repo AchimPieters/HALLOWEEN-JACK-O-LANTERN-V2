@@ -96,3 +96,7 @@ Upload the included `.ino` file or compile from source. Programming tools like `
 Enjoy your realistic or magical LED fire effect!
 
 ---
+
+## Documentation
+
+The full guide with wiring, background and photos is on StudioPieters: https://www.studiopieters.nl/halloween-jack-o-lantern-v2/
